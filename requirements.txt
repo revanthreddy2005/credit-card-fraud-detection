@@ -1,0 +1,16 @@
+<<<<<<< HEAD
+numpy==1.26.4
+pandas
+scikit-learn
+tensorflow==2.15
+imbalanced-learn
+flask
+=======
+tensorflow
+flask
+pandas
+numpy
+scikit-learn
+joblib
+matplotlib
+>>>>>>> 3be73ef14d1c7340c8e2895e5afffcee2c46fc9b

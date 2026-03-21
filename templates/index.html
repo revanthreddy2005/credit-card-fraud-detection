@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Fraud Detection</title>
+</head>
+<body>
+
+<h2>Credit Card Fraud Detection</h2>
+
+<form action="/predict" method="post">
+
+    {% for i in range(30) %}
+        <input type="text" name="f{{i}}" placeholder="Feature {{i}}" required><br>
+    {% endfor %}
+
+    <br>
+    <button type="submit">Predict</button>
+</form>
+
+<h3>{{ prediction }}</h3>
+
+</body>
+</html>
